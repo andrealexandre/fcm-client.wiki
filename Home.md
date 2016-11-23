@@ -1,4 +1,4 @@
-h1. fcm-client
+# fcm-client
 
 Documentation:
 https://firebase.google.com/docs/cloud-messaging/
