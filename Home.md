@@ -1,4 +1,2 @@
-# fcm-client
-
-Documentation:
+## Documentation
 https://firebase.google.com/docs/cloud-messaging/
